@@ -1,0 +1,39 @@
+﻿CHARADAS  |  Guía rápida
+
+1. Extrae todo el ZIP.
+2. Abre index.html en un navegador. Este archivo incluye el juego completo
+   y puede abrirse sin conexión. En el celular, usa «Abrir con» y elige
+   un navegador que ejecute JavaScript.
+3. Elige la temática y la duración. Pulsa Jugar, coloca el celular en
+   horizontal y toca Empezar. La ronda comienza al terminar la cuenta atrás.
+
+CONTROLES
+Inclina la pantalla hacia el techo para sumar un acierto o hacia el suelo
+para pasar. Vuelve al centro después de cada gesto. Si el sensor está activo,
+puedes ajustarlo en Calibrar sensor antes de empezar.
+
+En PC usa las flechas arriba y abajo o pulsa Acierto y Pasar. Pulsa P para
+pausar o continuar. El botón de pausa también permite terminar la ronda.
+
+Al abrir un archivo local, algunos navegadores restringen el sensor. En ese
+caso puedes jugar con los botones o usar la versión web con tu cuenta.
+https://charadas-al-vuelo-f29.vivacioussequoia32.chatgpt.site
+
+CÓDIGO Y RECURSOS
+La carpeta codigo contiene los archivos originales de la versión 3.
+Abre codigo/index.html para ver tus cambios después de editar y recargar.
+El index.html de la carpeta principal es una copia independiente y se
+mantiene igual cuando editas la carpeta codigo.
+
+  index.html          Página de entrada y orden de carga
+  style.css           Estilos para celular y computadora
+  words.js            24 opciones de juego, incluido el modo De todo
+  art.js              Ilustraciones e iconos en SVG
+  game.js             Menú, rondas, sonidos, controles y puntaje
+  tilt.js             Orientación y calibración del sensor
+  Nunito_700Bold.ttf  Fuente local
+  OFL.txt             Licencia de la fuente
+
+Para agregar palabras a una temática, abre codigo/words.js en un editor
+de texto, separa las entradas con | y guarda en UTF-8. La opción De todo
+se forma automáticamente con las entradas de todas las temáticas.
