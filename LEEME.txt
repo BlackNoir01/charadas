@@ -20,20 +20,20 @@ caso puedes jugar con los botones o usar la versión web con tu cuenta.
 https://charadas-al-vuelo-f29.vivacioussequoia32.chatgpt.site
 
 CÓDIGO Y RECURSOS
-La carpeta codigo contiene los archivos originales de la versión 3.
-Abre codigo/index.html para ver tus cambios después de editar y recargar.
-El index.html de la carpeta principal es una copia independiente y se
-mantiene igual cuando editas la carpeta codigo.
+La carpeta docs contiene los archivos editables de la versión 1.0.
+Abre docs/index.html para ver tus cambios después de editar y recargar.
+Charadas-offline.html es una copia independiente y no se actualiza
+automáticamente cuando editas la carpeta docs.
 
-  index.html          Página de entrada y orden de carga
-  style.css           Estilos para celular y computadora
-  words.js            24 opciones de juego, incluido el modo De todo
-  art.js              Ilustraciones e iconos en SVG
-  game.js             Menú, rondas, sonidos, controles y puntaje
-  tilt.js             Orientación y calibración del sensor
-  Nunito_700Bold.ttf  Fuente local
-  OFL.txt             Licencia de la fuente
+  docs/index.html          Página de entrada y orden de carga
+  docs/style.css           Estilos para celular y computadora
+  docs/words.js            Opciones de juego, incluido el modo De todo
+  docs/art.js              Ilustraciones e iconos en SVG
+  docs/game.js             Menú, rondas, sonidos, controles y puntaje
+  docs/tilt.js             Orientación y calibración del sensor
+  docs/Nunito_700Bold.ttf  Fuente local
+  docs/OFL.txt             Licencia de la fuente
 
-Para agregar palabras a una temática, abre codigo/words.js en un editor
+Para agregar palabras a una temática, abre docs/words.js en un editor
 de texto, separa las entradas con | y guarda en UTF-8. La opción De todo
 se forma automáticamente con las entradas de todas las temáticas.

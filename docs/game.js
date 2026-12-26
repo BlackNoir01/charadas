@@ -60,7 +60,7 @@ function choosePage(page){
 }
 function home(){
  clearInterval(tickID);release();stopSensor()
- render('home-screen',`<header><div class="brand">${logo}<span>Charadas</span></div>${soundBtn()}${round('help','help','Cómo jugar')}</header>
+ render('home-screen',`<header><div class="brand">${logo}<span>Charadas</span><small class="version">v1.0</small></div>${soundBtn()}${round('help','help','Cómo jugar')}</header>
  <section class="home"><h1 class="heading">${strokes}Elige una temática${strokes}</h1>
  <div class="pages" role="group" aria-label="Grupos de temáticas">${groups.map((g,i)=>`<button data-page="${i}" aria-pressed="${pageOf()===i}">${g}</button>`).join('')}</div>
  <div class="grid" role="group" aria-label="Temáticas">${categoryCards()}</div>
