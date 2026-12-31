@@ -1,37 +1,192 @@
-const categories = ['De todo','Animales','Cine y series','Comida','Deportes','Música','Videojuegos','Perú']
-const colors = ['#c5acff','#ffdb68','#ff9995','#72e3bf','#83d2ff','#ffa4d4','#a9baff','#ffb576']
-const decks=[
-'',
-'Elefante|Tigre|Canguro|Delfín|Jirafa|Gato|Perro|Mono|Ornitorrinco|Gallina|Pato|Lobo|Loro|Cocodrilo|Tortuga|Serpiente|Abeja|Conejo|León|Caballo|Pavo real|Vaca|Tiburón|Pulpo|Medusa|Oso polar|Pingüino|Pez globo|Rinoceronte|Burro|Ardilla|Panda|Gallo|Camaleón|Foca|Koala|Murciélago|Zorro|Gorila|Caracol|Cebra|Ratón|Mariposa|Avestruz|Araña|Cangrejo|Hipopótamo|Mapache|Búho|Perezoso|Camello|Flamenco|Erizo|Cerdo|Oveja|Sapo|Mosquito|Ballena|Nutria|Águila|Hormiga|Caballito de mar|Morsa|Puma|Carpincho|Tucán|Hiena|Castor|Pez payaso|Ganso|Cabra|Libélula|Gaviota|Dragón de Komodo|Mantarraya|Termita|Jaguar|Guepardo|Bisonte|Búfalo|Alacrán',
-'Titanic|El rey león|Shrek|Harry Potter|Toy Story|La casa de papel|Barbie|Stranger Things|Los Simpson|Rápidos y furiosos|Buscando a Nemo|Frozen|Coco|Avatar|Spider-Man|Los Vengadores|Batman|Breaking Bad|El juego del calamar|Merlina|Star Wars|El señor de los anillos|La era de hielo|Friends|Kung Fu Panda|Matrix|Jurassic Park|El conjuro|Intensamente|Mi pobre angelito|Los increíbles|El Chavo del 8|Dragon Ball|Naruto|One Piece|Los juegos del hambre|El aro|Up|Ratatouille|Madagascar|Piratas del Caribe|Transformers|Interestelar|Los Minions|Enredados|La sirenita|Jumanji|Volver al futuro|Los Picapiedra|El padrino|Misión imposible|El hombre de acero|El extraño mundo de Jack|Scooby-Doo|Mi villano favorito|La bella y la bestia|Scream|The Office|Game of Thrones|The Walking Dead|Encanto|Demon Slayer|Cómo entrenar a tu dragón|La máscara|El Grinch|WALL-E|Cars|Moana|El gato con botas|Deadpool|Gladiador|La momia|It|Aladdín|Black Panther|Rocky|La Cenicienta|Maléfica|El mago de Oz|Bob Esponja',
-'Hamburguesa|Pizza|Tacos|Hot dog|Sushi|Papas fritas|Helado|Espaguetis|Torta de chocolate|Pollo frito|Ensalada|Churros|Sandía|Plátano|Manzana|Uvas|Fresas|Piña|Mango|Mandarina|Palta|Coco rallado|Huevo frito|Panqueques|Tostadas|Cereal|Café con leche|Yogur|Queso|Chocolate caliente|Canchita|Algodón de azúcar|Gelatina|Galletas|Donas|Lasaña|Empanada|Sopa de pollo|Brócoli|Zanahoria|Ajo|Cebolla|Limón|Pepino|Tomate|Ramen|Burrito|Nachos|Mayonesa|Ají|Mostaza|Mantequilla|Leche condensada|Crema de maní|Miel|Sándwich de jamón|Tallarines verdes|Arroz con leche|Pan con chicharrón|Guacamole|Alitas picantes|Puré de papa|Té helado|Limonada|Yuca frita|Gomitas|Waffles|Brownie|Tiramisú|Torta de tres leches|Merengue|Maracuyá|Aceitunas|Durazno|Granadilla|Quinua|Lentejas|Omelette|Salchicha|Sopa instantánea',
-'Fútbol|Vóley|Básquet|Natación|Tenis|Boxeo|Karate|Surf|Béisbol|Golf|Ciclismo|Rugby|Esgrima|Patinaje|Escalada|Bádminton|Ping pong|Tiro con arco|Maratón|Gimnasia rítmica|Levantamiento de pesas|Lucha libre|Hockey sobre hielo|Equitación|Salto largo|Salto con garrocha|Buceo|Remo|Skateboarding|Paracaidismo|Fórmula 1|Esquí|Snowboard|Waterpolo|Ajedrez|Judo|Taekwondo|Bolos|Billar|Fútbol americano|Lanzamiento de jabalina|Triatlón|Lionel Messi|Cristiano Ronaldo|Neymar|Kylian Mbappé|Diego Maradona|Pelé|Usain Bolt|Michael Jordan|Serena Williams|Rafael Nadal|Mike Tyson|LeBron James|Paolo Guerrero|Claudio Pizarro|Copa del Mundo|Juegos Olímpicos|Champions League|Tiro penal|Tarjeta roja|Árbitro|Arquero|Fuera de juego|Chalaca|Tiro de esquina|Autogol|Medalla de oro|Anotar un triple|Mate de vóley|Saltar la soga|Carrera de relevos|Piloto de carreras|Hacer abdominales|Dominadas|Sentadillas|Entrenador|Pista de atletismo|Tabla de surf|Balón de Oro',
-'Guitarra eléctrica|Piano|Batería|Violín|Flauta|Saxofón|Trompeta|Acordeón|Maracas|Arpa|Ukelele|Bajo eléctrico|Pandereta|Micrófono|Audífonos|DJ|Karaoke|Orquesta|Coro|Concierto|Reguetón|Salsa|Cumbia|Bachata|Merengue dominicano|Rock|Heavy metal|Rap|Jazz|K-pop|Ópera|Disco de vinilo|Videoclip|Solista|Dúo|Bad Bunny|Shakira|Karol G|Daddy Yankee|Luis Miguel|Juan Gabriel|Selena Quintanilla|Grupo 5|Gian Marco|Eva Ayllón|Bruno Mars|Taylor Swift|Michael Jackson|Beyoncé|Lady Gaga|The Beatles|Queen|BTS|Rosalía|Dua Lipa|Adele|Coldplay|Justin Bieber|Ed Sheeran|Rihanna|Marc Anthony|Maluma|Feid|J Balvin|Rauw Alejandro|Romeo Santos|Juanes|Luis Fonsi|Despacito|La Macarena|Waka Waka|Gasolina|Thriller|Bohemian Rhapsody|Gangnam Style|Aserejé|Bailar pegados|Hacer beatbox|Disco de oro|El baile del gorila',
-'Minecraft|Fortnite|Roblox|Valorant|Overwatch|Elden Ring|Pokémon|Tetris|Pac-Man|Super Mario Bros.|Mario Kart|The Legend of Zelda|Grand Theft Auto|Free Fire|League of Legends|Dota 2|Counter-Strike|Call of Duty|Clash Royale|Clash of Clans|Brawl Stars|Among Us|Fall Guys|Candy Crush|Subway Surfers|Angry Birds|Los Sims|The Last of Us|God of War|Resident Evil|Silent Hill|Mortal Kombat|Street Fighter|Tekken|Halo|Sonic|Crash Bandicoot|Animal Crossing|FIFA|Rocket League|Red Dead Redemption|Dark Souls|Hollow Knight|Stardew Valley|Terraria|Five Nights at Freddy’s|Geometry Dash|Cuphead|Just Dance|Guitar Hero|Plants vs. Zombies|Wii Sports|Super Smash Bros.|Portal|Left 4 Dead|Rainbow Six Siege|Apex Legends|Zelda|Pikachu|Luigi|Yoshi|Kirby|Donkey Kong|Bowser|Kratos|Lara Croft|Creeper|Enderman|PlayStation|Nintendo Switch|Xbox|Game Boy|Control de consola|Realidad virtual|Jefe final|Pantalla dividida|Punto de guardado|Subir de nivel|Game over|Batalla campal',
-'Machu Picchu|Ceviche|Lomo saltado|Ají de gallina|Anticuchos|Pisco sour|Chicha morada|Pollo a la brasa|Papa a la huancaína|Suspiro a la limeña|Mazamorra morada|Picarones|Inca Kola|Causa limeña|Arroz chaufa|Salchipapa|Rocoto relleno|Pachamanca|Cuy chactado|Panetón|Lúcuma|Choclo con queso|Cajón peruano|Marinera|Huayno|Danza de las tijeras|Inti Raymi|Señor de los Milagros|Fiestas Patrias|Torito de Pucará|Caballo de paso|Líneas de Nazca|Lago Titicaca|Cañón del Colca|Montaña de siete colores|Huacachina|Chan Chan|Sacsayhuamán|Islas Ballestas|Plaza de Armas|Costa Verde|Parque de las Leyendas|Circuito Mágico del Agua|Puente de los Suspiros|Lima|Arequipa|Cusco|Iquitos|Trujillo|Puno|Piura|Máncora|Amazonas|Huascarán|Misti|Cóndor andino|Gallito de las rocas|Vicuña|Llama|Alpaca|Perro sin pelo|Mototaxi|Combi|Metropolitano|Tren eléctrico|Gamarra|Estadio Nacional|Alianza Lima|Universitario de Deportes|Sporting Cristal|La Blanquirroja|Chabuca Granda|Mario Vargas Llosa|Miguel Grau|Túpac Amaru|Inca Pachacútec|Al fondo hay sitio|El cuy mágico|Caballito de totora|Chullo'
-].map(s=>s?s.split('|'):[])
+const categories = ['De todo']
+const colors = ['#c5acff']
+const decks = [[]]
 
-// Cada bloque conserva el mismo orden que sus ilustraciones.
+// Mantener el orden de las ilustraciones de art.js. Cada | separa dos tarjetas.
 function addTheme(name,color,words){
  categories.push(name)
  colors.push(color)
- decks.push(words.split('|'))
+ decks.push(words.split(/\s*\|\s*/))
 }
-addTheme('Famosos','#ffa4d4','Leonardo DiCaprio|Dwayne Johnson|Tom Cruise|Will Smith|Johnny Depp|Angelina Jolie|Brad Pitt|Jennifer Aniston|Jim Carrey|Adam Sandler|Jackie Chan|Robert Downey Jr.|Margot Robbie|Ryan Reynolds|Tom Holland|Zendaya|Keanu Reeves|Emma Watson|Daniel Radcliffe|Vin Diesel|Arnold Schwarzenegger|Sylvester Stallone|Morgan Freeman|Samuel L. Jackson|Scarlett Johansson|Chris Hemsworth|Pedro Pascal|Jenna Ortega|Sofía Vergara|Salma Hayek|Eugenio Derbez|Chespirito|Cantinflas|Mr. Bean|Charlie Chaplin|Marilyn Monroe|Elvis Presley|Freddie Mercury|Madonna|Jennifer Lopez|Britney Spears|Snoop Dogg|Eminem|Billie Eilish|Ariana Grande|Selena Gomez|Miley Cyrus|Harry Styles|Beyoncé|Shakira|Bad Bunny|Taylor Swift|Cristiano Ronaldo|Lionel Messi|Usain Bolt|Michael Jackson|Elon Musk|Albert Einstein|Frida Kahlo|Gordon Ramsay')
-addTheme('Superhéroes','#85d2ff','Superman|Batman|Spider-Man|Iron Man|Capitán América|Hulk|Thor|Mujer Maravilla|Flash|Aquaman|Linterna Verde|Pantera Negra|Viuda Negra|Ojo de Halcón|Doctor Strange|Wolverine|Deadpool|Capitana Marvel|Ant-Man|Visión|Bruja Escarlata|Hombre de Hielo|Tormenta|Cíclope|Profesor X|Groot|Rocket Raccoon|Star-Lord|Gamora|Drax|Daredevil|Robin|Batgirl|Supergirl|Shazam|Cyborg|Raven|Chico Bestia|Starfire|Flecha Verde|La Mole|Antorcha Humana|Mujer Invisible|Míster Fantástico|Miles Morales|Spider-Gwen|Elastigirl|Míster Increíble|Dash|Violeta Parr|Frozono|Hancock|Hellboy|Blade|Falcon|Soldado del Invierno|War Machine|Venom|Avispa|Silver Surfer')
-addTheme('Anime','#ffb575','Goku|Vegeta|Gohan|Piccolo|Freezer|Trunks|Krilin|Bulma|Majin Buu|Cell|Shenlong|Kamehameha|Esferas del dragón|Naruto Uzumaki|Sasuke|Sakura Haruno|Kakashi|Itachi|Hinata|Gaara|Jutsu de clones de sombra|Luffy|Zoro|Sanji|Nami|Chopper|Sombrero de paja|Ash Ketchum|Pikachu|Charmander|Squirtle|Bulbasaur|Jigglypuff|Equipo Rocket|Pokébola|Sailor Moon|Seiya|Los caballeros del zodiaco|Doraemon|Oliver Atom|Supercampeones|Inuyasha|Ranma ½|Yu-Gi-Oh!|Digimon|Light Yagami|Ryuk|Death Note|Eren Jaeger|Mikasa|Levi Ackerman|Tanjiro|Nezuko|Saitama|Gojo|Anya Forger|Totoro|El viaje de Chihiro|Deku|All Might')
-addTheme('Disney y Pixar','#c5acff','Mickey Mouse|Minnie Mouse|Pato Donald|Goofy|Pluto|Daisy|Winnie Pooh|Tigger|Stitch|Lilo|Simba|Mufasa|Timón|Pumba|Scar|Ariel|Úrsula|Sebastián|Blancanieves|La Cenicienta|Bella y la Bestia|Aladdín|Jasmín|Genio de la lámpara|Dumbo|Bambi|Pinocho|Mulan|Pocahontas|Rapunzel|Moana|Maui|Elsa|Anna de Frozen|Olaf|Mirabel Madrigal|Bruno Madrigal|Peter Pan|Campanita|Capitán Garfio|Woody|Buzz Lightyear|Jessie de Toy Story|Rayo McQueen|Mate de Cars|Nemo|Dory|Mike Wazowski|Sulley|Boo|Remy de Ratatouille|WALL-E|Eva de WALL-E|Miguel de Coco|Alegría de Intensamente|Tristeza de Intensamente|Carl de Up|Russell de Up|Mérida de Valiente|Edna Moda')
-addTheme('Dibujos','#ffdc6c','Bob Esponja|Patricio Estrella|Calamardo|Don Cangrejo|Arenita|Gary el caracol|Plankton|Homero Simpson|Marge Simpson|Bart Simpson|Lisa Simpson|Maggie Simpson|Sr. Burns|Ned Flanders|Tom y Jerry|Bugs Bunny|Pato Lucas|Piolín|Silvestre|Correcaminos|Coyote|Porky|Taz|Scooby-Doo|Shaggy|Vilma|Pedro Picapiedra|Pablo Mármol|Los Supersónicos|El oso Yogui|Popeye|La Pantera Rosa|Garfield|Snoopy|Charlie Brown|Los Pitufos|Las chicas superpoderosas|El laboratorio de Dexter|Johnny Bravo|Coraje, el perro cobarde|Samurái Jack|Ben 10|Finn y Jake|Gumball|Darwin de Gumball|Mordecai y Rigby|Phineas y Ferb|Perry el ornitorrinco|Los padrinos mágicos|Jimmy Neutrón|Dora la exploradora|Los Rugrats|Hey Arnold!|Aang|Peppa Pig|Bluey|Paw Patrol|Las Tortugas Ninja|He-Man|El Pájaro Loco')
-addTheme('Fútbol','#7ce2bf','Lionel Messi|Cristiano Ronaldo|Neymar|Kylian Mbappé|Erling Haaland|Vinícius Júnior|Ronaldinho|Ronaldo Nazário|Zinedine Zidane|David Beckham|Diego Maradona|Pelé|Luis Suárez|Luka Modrić|Sergio Ramos|Gerard Piqué|Iker Casillas|Gianluigi Buffon|Karim Benzema|Mohamed Salah|Robert Lewandowski|Ángel Di María|Dibu Martínez|Kaká|Zlatan Ibrahimović|Andrés Iniesta|Paolo Guerrero|Jefferson Farfán|Claudio Pizarro|Gianluca Lapadula|Pedro Gallese|Teófilo Cubillas|Ricardo Gareca|Real Madrid|Barcelona|Manchester United|Manchester City|Liverpool|Bayern Múnich|PSG|Juventus|Boca Juniors|River Plate|Alianza Lima|Universitario de Deportes|Sporting Cristal|Copa América|Copa Libertadores|Champions League|Mundial de fútbol|Balón de Oro|Hat-trick|Tanda de penales|Gol de cabeza|Tiro libre|Atajar un penal|Hacer una chalaca|Celebrar un gol|Revisar el VAR|Barrera de jugadores')
-addTheme('Marcas','#ff9d97','Coca-Cola|Pepsi|Inca Kola|Sprite|Fanta|Red Bull|Monster Energy|Starbucks|McDonald’s|Burger King|KFC|Pizza Hut|Domino’s Pizza|Dunkin’|Bembos|Popeyes|Oreo|Doritos|Pringles|Cheetos|Lay’s|Nestlé|Nutella|Gloria|D’Onofrio|Sublime|Detergente Ariel|Colgate|Nivea|Dove|Nike|Adidas|Puma (ropa deportiva)|Reebok|Converse|Vans|Zara|Gucci|Louis Vuitton|Rolex|Apple|Samsung|Xiaomi|Huawei|Sony|Nintendo|Microsoft|Google|Amazon|Netflix|Disney+|Spotify|Toyota|BMW|Mercedes-Benz|Ferrari|Lamborghini|Tesla|Honda|Volkswagen')
-addTheme('Internet','#a9baff','TikTok|Instagram|Facebook|WhatsApp|YouTube|Twitch|Discord|Snapchat|Telegram|Pinterest|Twitter|Reddit|Google Maps|Gmail|Zoom|Spotify|ChatGPT|Wikipedia|Netflix|Duolingo|Uber|Rappi|Yape|Plin|Mercado Libre|Amazon|Temu|Shein|MrBeast|Ibai|El Rubius|AuronPlay|Luisito Comunica|Fernanfloo|Germán Garmendia|Dross|Descargar una app|Streamer|Influencer|Selfie|Hacer un unboxing|Subir una historia|Grabar un TikTok|Dar like|Dejar en visto|Mandar un sticker|Enviar un audio|Hacer una videollamada|Compartir pantalla|Captura de pantalla|Filtro de perrito|Meme de la señora y el gato|Gato llorando|Perrito Cheems|Doge|Rickroll|Botón de suscribirse|Modo avión|Wi-Fi|Código QR')
-addTheme('Acciones','#78e4c0','Cepillarse los dientes|Lavarse el pelo|Peinarse|Afeitarse|Maquillarse|Ponerse perfume|Atarse los zapatos|Ponerse medias|Hacerse una trenza|Cortarse las uñas|Estornudar|Bostezar|Roncar|Silbar|Tener hipo|Aplaudir|Saltar la soga|Hacer sentadillas|Hacer planchas|Trepar un árbol|Hacer malabares|Bailar salsa|Tocar el piano|Tocar la guitarra|Cantar en la ducha|Leer un libro|Escribir una carta|Pintar un cuadro|Tomar una foto|Jugar videojuegos|Pasear al perro|Acariciar un gato|Montar a caballo|Pescar|Manejar una moto|Remar|Bucear|Esquiar|Patinar|Volar una cometa|Patear una pelota|Inflar un globo|Soplar velas|Abrir un regalo|Preparar café|Freír un huevo|Pelar un plátano|Cortar cebolla|Amasar pan|Exprimir un limón|Comer fideos|Beber con cañita|Barrer|Trapear|Lavar los platos|Planchar una camisa|Tender la cama|Regar las plantas|Cambiar un foco|Martillar un clavo')
-addTheme('Profesiones','#ffb575','Médico|Enfermera|Dentista|Veterinario|Cirujano|Psicóloga|Farmacéutico|Nutricionista|Fisioterapeuta|Paramédico|Policía|Bombero|Salvavidas|Guardia de seguridad|Soldado|Detective|Abogada|Juez|Presidente|Alcalde|Profesor|Director de colegio|Bibliotecaria|Científico|Astronauta|Ingeniero de sistemas|Arquitecta|Programador|Electricista|Mecánico|Carpintero|Gasfitero|Albañil|Pintor de casas|Jardinero|Agricultor|Pescador|Minero|Panadero|Pastelera|Chef|Mesero|Barista|Cajero|Vendedor ambulante|Repartidor|Taxista|Piloto de avión|Azafata|Capitán de barco|Peluquero|Maquilladora|Sastre|Fotógrafo|Periodista|Actor|Cantante|Payaso|Mago|Árbitro')
-addTheme('Objetos','#85d2ff','Celular|Cargador|Control remoto|Televisor|Laptop|Teclado|Mouse|Impresora|Cámara de fotos|Reloj de pulsera|Despertador|Calculadora|Linterna|Pilas|Ventilador|Secadora de pelo|Plancha|Licuadora|Tostadora|Microondas|Refrigeradora|Lavadora|Aspiradora|Escoba|Trapeador|Esponja|Balde|Jabón|Toalla|Cepillo de dientes|Peine|Espejo|Papel higiénico|Paraguas|Lentes de sol|Mochila|Maleta|Billetera|Llaves|Candado|Tijeras|Lapicero|Borrador|Cuaderno|Regla|Engrapadora|Martillo|Destornillador|Taladro|Cinta métrica|Almohada|Colchón|Silla|Mesa|Botella|Taza|Tenedor|Cuchara|Sartén|Sacacorchos')
-addTheme('Países','#a9baff','Perú|Argentina|Bolivia|Brasil|Chile|Colombia|Ecuador|Paraguay|Uruguay|Venezuela|México|Estados Unidos|Canadá|Cuba|Panamá|Costa Rica|Jamaica|República Dominicana|Guatemala|El Salvador|España|Portugal|Francia|Italia|Alemania|Reino Unido|Irlanda|Países Bajos|Bélgica|Suiza|Suecia|Noruega|Finlandia|Dinamarca|Islandia|Grecia|Rusia|Ucrania|Polonia|Croacia|Turquía|China|Japón|Corea del Sur|Corea del Norte|India|Tailandia|Indonesia|Filipinas|Vietnam|Arabia Saudita|Emiratos Árabes Unidos|Catar|Egipto|Marruecos|Sudáfrica|Nigeria|Kenia|Australia|Nueva Zelanda')
-addTheme('Lugares','#ffdc6c','Playa|Piscina|Parque|Zoológico|Acuario|Cine|Teatro|Circo|Museo|Biblioteca|Colegio|Universidad|Jardín de niños|Hospital|Consultorio dental|Farmacia|Comisaría|Estación de bomberos|Cárcel|Iglesia|Cementerio|Banco|Supermercado|Mercado|Centro comercial|Tienda de ropa|Zapatería|Panadería|Heladería|Restaurante|Cafetería|Chifa|Pollería|Peluquería|Gimnasio|Estadio|Discoteca|Karaoke|Hotel|Aeropuerto|Estación de tren|Paradero de bus|Puerto|Grifo|Estacionamiento|Taller mecánico|Oficina|Ascensor|Baño público|Cocina|Dormitorio|Balcón|Azotea|Granja|Bosque|Desierto|Selva|Montaña|Cueva|Parque de diversiones')
-addTheme('Transporte','#ff9d97','Auto|Taxi|Combi|Mototaxi|Bus escolar|Bus de dos pisos|Metropolitano|Microbús|Camión de basura|Camión de bomberos|Camión de mudanza|Camión cisterna|Ambulancia|Patrullero|Limusina|Camioneta|Auto de carreras|Auto convertible|Auto eléctrico|Carro antiguo|Tractor|Excavadora|Grúa|Tanque de guerra|Casa rodante|Motocicleta|Moto de reparto|Bicicleta|Bicicleta con rueditas|Bicicleta doble|Triciclo|Monociclo|Patineta|Patines|Scooter eléctrico|Silla de ruedas|Carrito de bebé|Carruaje|Trineo|Tren|Tren bala|Metro|Tranvía|Teleférico|Avión|Avioneta|Helicóptero|Globo aerostático|Cohete espacial|Nave espacial|Parapente|Barco pirata|Crucero|Velero|Lancha|Canoa|Kayak|Submarino|Moto de agua|Yate')
-addTheme('Emociones','#ffa4d4','Alegría|Tristeza|Enojo|Miedo|Sorpresa|Asco|Vergüenza|Celos|Envidia|Orgullo|Nervios|Ansiedad|Aburrimiento|Calma|Confusión|Entusiasmo|Frustración|Alivio|Culpa|Nostalgia|Amor|Ternura|Admiración|Timidez|Pánico|Desesperación|Impaciencia|Gratitud|Esperanza|Decepción|Desconfianza|Curiosidad|Inseguridad|Satisfacción|Soledad|Arrepentimiento|Indiferencia|Agobio|Valentía|Euforia|Ilusión|Mal humor|Pereza|Dolor|Sueño|Hambre|Sed|Cansancio|Mareo|Frío|Calor|Picazón|Cosquillas|Susto|Ganas de llorar|Ataque de risa|Corazón roto|Miedo a las alturas|Miedo a la oscuridad|Amor a primera vista')
-addTheme('Situaciones','#c5acff','Pisar un chicle|Resbalar con una cáscara|Pisar una pieza de Lego|Quemarse la lengua|Comer algo muy picante|Probar un limón ácido|Abrir un frasco atascado|Quedarse sin papel higiénico|Llegar tarde a clases|Perder el bus|Correr bajo la lluvia|Olvidar la contraseña|Quedarse sin batería|Perder las llaves|Buscar los lentes que llevas puestos|Quedarse en un ascensor|Encontrar dinero en la calle|Ganar la lotería|Pedir matrimonio|Recibir una sorpresa|Abrir un regalo feo|Fingir estar dormido|Despertar de una pesadilla|Dormirse en clase|Copiar en un examen|Sacar un veinte|Hacer trampa en un juego|Escuchar un chisme|Guardar un secreto|Mandar un mensaje al chat equivocado|Hablar con el micro apagado|Quedarse sin internet|Romper la pantalla del celular|Que te dejen en visto|Ver una película de terror|Llorar con una novela|Cantar con audífonos|Bailar sin ritmo|Olvidar la letra de una canción|Contar un mal chiste|Pisar un charco|Perderse en un centro comercial|Esperar en una cola larga|Hacerse un mal corte de pelo|Reventar un globo|Atrapar un mosquito|Huir de una abeja|Ver una cucaracha|Pasear a un perro enorme|Cambiar un pañal|Armar una carpa|Chocar los cinco y fallar|Llegar a una fiesta sin conocer a nadie|Recibir un pelotazo|Fallar un penal|Gritar un gol|Pedir la cuenta|Controlar la risa|Escapar de un perro|Quedarse dormido en el bus')
 
+// Clásicas
+addTheme('Animales','#ffdb68',`Elefante|Tigre|Canguro|Delfín|Jirafa|Gato|Perro|Mono|Ornitorrinco|Gallina|
+Pato|Lobo|Loro|Cocodrilo|Tortuga|Serpiente|Abeja|Conejo|León|Caballo|
+Pavo|Vaca|Tiburón|Pulpo|Medusa|Oso|Pingüino|Pez|Rinoceronte|Burro|
+Ardilla|Panda|Gallo|Camaleón|Foca|Koala|Murciélago|Zorro|Gorila|Caracol|
+Cebra|Ratón|Mariposa|Avestruz|Araña|Cangrejo|Hipopótamo|Mapache|Búho|Perezoso|
+Camello|Flamenco|Erizo|Cerdo|Oveja|Sapo|Mosquito|Ballena|Nutria|Águila|
+Hormiga|Rana|Morsa|Puma|Carpincho|Tucán|Hiena|Castor|Pulga|Ganso|
+Cabra|Libélula|Gaviota|Iguana|Mantarraya|Termita|Jaguar|Guepardo|Bisonte|Búfalo|
+Alacrán`)
+
+addTheme('Cine y series','#ff9995',`Titanic|El rey león|Shrek|Harry Potter|Toy Story|Dark|Barbie|Stranger Things|Loki|Rápidos y furiosos|
+Buscando a Nemo|Frozen|Coco|Avatar|Spider-Man|Los Vengadores|Batman|Breaking Bad|Wonka|Merlina|
+Star Wars|El hobbit|Duna|Friends|Kung Fu Panda|Matrix|Jurassic Park|El conjuro|Intensamente|Mi pobre angelito|
+Los increíbles|El Chavo|Dragon Ball|Naruto|One Piece|Los Simpson|El aro|Up|Ratatouille|Madagascar|
+Piratas del Caribe|Transformers|Interestelar|Los Minions|Enredados|La sirenita|Jumanji|Volver al futuro|Los Picapiedra|El padrino|
+Misión imposible|Superman|Beetlejuice|Scooby-Doo|Mi villano favorito|Crepúsculo|Scream|The Office|Game of Thrones|The Walking Dead|
+Encanto|Demon Slayer|Mulán|La máscara|Grinch|WALL-E|Cars|Moana|Garfield|Deadpool|
+Gladiador|La momia|It|Aladdín|Pantera Negra|Rocky|Cenicienta|Maléfica|Wicked|Bob Esponja`)
+
+addTheme('Comida','#72e3bf',`Hamburguesa|Pizza|Tacos|Pan|Sushi|Papas|Helado|Espaguetis|Torta|Pollo|
+Ensalada|Churros|Sandía|Plátano|Manzana|Uvas|Fresas|Piña|Mango|Mandarina|
+Palta|Coco|Huevo|Panqueques|Tostadas|Cereal|Café|Yogur|Queso|Chocolate|
+Canchita|Caramelo|Gelatina|Galletas|Donas|Lasaña|Empanada|Sopa|Brócoli|Zanahoria|
+Ajo|Cebolla|Limón|Pepino|Tomate|Ramen|Burrito|Nachos|Mayonesa|Ají|
+Mostaza|Mantequilla|Leche|Maní|Miel|Sándwich|Tallarines|Arroz|Chicharrón|Guacamole|
+Alitas|Puré|Té|Limonada|Yuca|Gomitas|Wafles|Brownie|Tiramisú|Flan|
+Merengue|Maracuyá|Aceitunas|Durazno|Granadilla|Quinua|Lentejas|Tortilla|Salchicha|Atún`)
+
+addTheme('Deportes','#83d2ff',`Fútbol|Vóley|Básquet|Natación|Tenis|Boxeo|Karate|Surf|Béisbol|Golf|
+Ciclismo|Rugby|Esgrima|Patinaje|Escalada|Bádminton|Pimpón|Arquería|Maratón|Gimnasia|
+Pesas|Lucha|Hockey|Equitación|Atletismo|Pértiga|Buceo|Remo|Skate|Paracaidismo|
+Fórmula 1|Esquí|Snowboard|Waterpolo|Ajedrez|Judo|Taekwondo|Bolos|Billar|Automovilismo|
+Jabalina|Triatlón|Messi|Cristiano Ronaldo|Neymar|Mbappé|Maradona|Pelé|Usain Bolt|Michael Jordan|
+Serena Williams|Nadal|Mike Tyson|LeBron James|Paolo Guerrero|Claudio Pizarro|Mundial|Olimpiadas|Champions League|Penal|
+Tarjeta|Árbitro|Arquero|Silbato|Chalaca|Córner|Autogol|Medalla|Triple|Remate|
+Soga|Relevo|Piloto|Abdominales|Dominadas|Sentadilla|Entrenador|Raqueta|Canasta|Trofeo`)
+
+addTheme('Música','#ffa4d4',`Guitarra|Piano|Batería|Violín|Flauta|Saxofón|Trompeta|Acordeón|Maracas|Arpa|
+Ukelele|Bajo|Pandereta|Micrófono|Audífonos|DJ|Karaoke|Orquesta|Coro|Concierto|
+Reguetón|Salsa|Cumbia|Bachata|Merengue|Rock|Metal|Rap|Jazz|K-pop|
+Ópera|Vinilo|Videoclip|Solista|Dúo|Bad Bunny|Shakira|Karol G|Daddy Yankee|Luis Miguel|
+Juan Gabriel|Selena Quintanilla|Grupo 5|Gian Marco|Eva Ayllón|Bruno Mars|Taylor Swift|Michael Jackson|Beyoncé|Lady Gaga|
+The Beatles|Queen|BTS|Rosalía|Dua Lipa|Adele|Coldplay|Justin Bieber|Ed Sheeran|Rihanna|
+Marc Anthony|Maluma|Feid|J Balvin|Rauw Alejandro|Romeo Santos|Juanes|Luis Fonsi|Despacito|La Macarena|
+Waka Waka|Gasolina|Thriller|Bohemian Rhapsody|Gangnam Style|Aserejé|Tambor|Beatbox|Parlante|Armónica`)
+
+addTheme('Videojuegos','#a9baff',`Minecraft|Fortnite|Roblox|Valorant|Overwatch|Elden Ring|Pokémon|Tetris|Pac-Man|Mario Bros.|
+Mario Kart|Metroid|GTA|Free Fire|LoL|Dota 2|Counter-Strike|Call of Duty|Clash Royale|Clash of Clans|
+Brawl Stars|Among Us|Fall Guys|Candy Crush|Subway Surfers|Angry Birds|Los Sims|Doom|God of War|Resident Evil|
+Silent Hill|Mortal Kombat|Street Fighter|Tekken|Halo|Sonic|Crash Bandicoot|Animal Crossing|FIFA|Rocket League|
+Red Dead Redemption|Dark Souls|Hollow Knight|Stardew Valley|Terraria|FNAF|Geometry Dash|Cuphead|Just Dance|Guitar Hero|
+Plants vs. Zombies|Wii Sports|Smash Bros.|Portal|Left 4 Dead|Rainbow Six|Apex Legends|Zelda|Pikachu|Luigi|
+Yoshi|Kirby|Donkey Kong|Bowser|Kratos|Lara Croft|Creeper|Enderman|PlayStation|Nintendo Switch|
+Xbox|Game Boy|Mando|Joystick|Jefe|Multijugador|Partida|Nivel|Arcade|Consola`)
+
+addTheme('Perú','#ffb576',`Machu Picchu|Ceviche|Chilcano|Anticuchos|Pisco|Chicha|Chaufa|Huancaína|Tamal|Mazamorra|
+Picarones|Inca Kola|Causa|Pachacámac|Salchipapa|Rocoto|Pachamanca|Cuy|Panetón|Lúcuma|
+Choclo|Cajón|Marinera|Huayno|Festejo|Inti Raymi|Procesión|Escarapela|Quena|Charango|
+Nazca|Titicaca|Colca|Vinicunca|Huacachina|Chan Chan|Sacsayhuamán|Paracas|Miraflores|Costa Verde|
+Barranco|Callao|Lima|Arequipa|Cusco|Iquitos|Trujillo|Puno|Piura|Máncora|
+Amazonas|Huascarán|Misti|Cóndor|Vicuña|Llama|Alpaca|Zampoña|Mototaxi|Combi|
+Metropolitano|Gamarra|Alianza Lima|Universitario|Sporting Cristal|Blanquirroja|Chabuca Granda|Vargas Llosa|Miguel Grau|Túpac Amaru|
+Pachacútec|Inca|Chasqui|Quipu|Totora|Chullo|Poncho|Retablo|Tumi|Sol`)
+
+// Cultura pop
+addTheme('Famosos','#ffa4d4',`Leonardo DiCaprio|Dwayne Johnson|Tom Cruise|Will Smith|Johnny Depp|Angelina Jolie|Brad Pitt|Jennifer Aniston|Jim Carrey|Adam Sandler|
+Jackie Chan|Robert Downey Jr.|Margot Robbie|Ryan Reynolds|Tom Holland|Zendaya|Keanu Reeves|Emma Watson|Daniel Radcliffe|Vin Diesel|
+Arnold Schwarzenegger|Sylvester Stallone|Morgan Freeman|Samuel L. Jackson|Scarlett Johansson|Chris Hemsworth|Pedro Pascal|Jenna Ortega|Sofía Vergara|Salma Hayek|
+Eugenio Derbez|Chespirito|Cantinflas|Mr. Bean|Charlie Chaplin|Marilyn Monroe|Elvis Presley|Freddie Mercury|Madonna|Jennifer Lopez|
+Britney Spears|Snoop Dogg|Eminem|Billie Eilish|Ariana Grande|Selena Gomez|Miley Cyrus|Harry Styles|Beyoncé|Shakira|
+Bad Bunny|Taylor Swift|Cristiano Ronaldo|Messi|Usain Bolt|Michael Jackson|Elon Musk|Albert Einstein|Frida Kahlo|Gordon Ramsay`)
+
+addTheme('Superhéroes','#85d2ff',`Superman|Batman|Spider-Man|Iron Man|Capitán América|Hulk|Thor|Mujer Maravilla|Flash|Aquaman|
+Linterna Verde|Pantera Negra|Viuda Negra|Ojo de Halcón|Doctor Strange|Wolverine|Deadpool|Capitana Marvel|Ant-Man|Visión|
+Bruja Escarlata|Iceman|Tormenta|Cíclope|Profesor X|Groot|Rocket Raccoon|Star-Lord|Gamora|Drax|
+Daredevil|Robin|Batgirl|Supergirl|Shazam|Cyborg|Raven|Chico Bestia|Starfire|Flecha Verde|
+La Mole|Antorcha Humana|Mujer Invisible|Míster Fantástico|Miles Morales|Spider-Gwen|Elastigirl|Míster Increíble|Dash|Violeta Parr|
+Frozono|Hancock|Hellboy|Blade|Falcon|Soldado del Invierno|War Machine|Venom|Avispa|Silver Surfer`)
+
+addTheme('Anime','#ffb575',`Goku|Vegeta|Gohan|Piccolo|Freezer|Trunks|Krilin|Bulma|Majin Buu|Cell|
+Shenlong|Kamehameha|Yamcha|Naruto|Sasuke|Sakura|Kakashi|Itachi|Hinata|Gaara|
+Rasengan|Luffy|Zoro|Sanji|Nami|Chopper|Shanks|Ash|Pikachu|Charmander|
+Squirtle|Bulbasaur|Jigglypuff|Equipo Rocket|Pokébola|Sailor Moon|Seiya|Pegaso|Doraemon|Oliver Atom|
+Supercampeones|Inuyasha|Ranma ½|Yu-Gi-Oh!|Digimon|Light Yagami|Ryuk|Death Note|Eren Jaeger|Mikasa|
+Levi|Tanjiro|Nezuko|Saitama|Gojo|Anya|Totoro|Chihiro|Deku|All Might`)
+
+addTheme('Disney y Pixar','#c5acff',`Mickey Mouse|Minnie Mouse|Pato Donald|Goofy|Pluto|Daisy|Winnie Pooh|Tigger|Stitch|Lilo|
+Simba|Mufasa|Timón|Pumba|Scar|Ariel|Úrsula|Sebastián|Blancanieves|Cenicienta|
+Bella|Aladdín|Jasmín|Genio|Dumbo|Bambi|Pinocho|Mulán|Pocahontas|Rapunzel|
+Moana|Maui|Elsa|Anna|Olaf|Mirabel|Bruno|Peter Pan|Campanita|Capitán Garfio|
+Woody|Buzz Lightyear|Jessie|Rayo McQueen|Mate|Nemo|Dory|Mike Wazowski|Sulley|Boo|
+Remy|WALL-E|Eva|Miguel|Alegría|Tristeza|Carl|Russell|Mérida|Edna Moda`)
+
+addTheme('Dibujos','#ffdc6c',`Bob Esponja|Patricio|Calamardo|Don Cangrejo|Arenita|Gary|Plankton|Homero|Marge|Bart|
+Lisa|Maggie|Sr. Burns|Ned Flanders|Tom y Jerry|Bugs Bunny|Pato Lucas|Piolín|Silvestre|Correcaminos|
+Coyote|Porky|Taz|Scooby-Doo|Shaggy|Vilma|Pedro Picapiedra|Pablo Mármol|Los Supersónicos|Yogui|
+Popeye|Pantera Rosa|Garfield|Snoopy|Charlie Brown|Los Pitufos|Bombón|Dexter|Johnny Bravo|Coraje|
+Samurái Jack|Ben 10|Finn|Gumball|Darwin|Rigby|Phineas y Ferb|Perry|Cosmo|Jimmy Neutrón|
+Dora|Los Rugrats|Hey Arnold!|Aang|Peppa Pig|Bluey|Paw Patrol|Tortugas Ninja|He-Man|Pájaro Loco`)
+
+addTheme('Fútbol','#7ce2bf',`Messi|Cristiano Ronaldo|Neymar|Mbappé|Haaland|Vinícius Júnior|Ronaldinho|Ronaldo Nazário|Zidane|Beckham|
+Maradona|Pelé|Luis Suárez|Luka Modrić|Sergio Ramos|Gerard Piqué|Casillas|Buffon|Karim Benzema|Mohamed Salah|
+Lewandowski|Di María|Dibu Martínez|Kaká|Zlatan|Andrés Iniesta|Paolo Guerrero|Jefferson Farfán|Claudio Pizarro|Lapadula|
+Pedro Gallese|Teófilo Cubillas|Gareca|Real Madrid|Barcelona|Manchester United|Manchester City|Liverpool|Bayern Múnich|PSG|
+Juventus|Boca Juniors|River Plate|Alianza Lima|Universitario|Sporting Cristal|Copa América|Copa Libertadores|Champions League|Mundial|
+Balón de Oro|Hat-trick|Penal|Cabezazo|Falta|Atajada|Chalaca|Gol|VAR|Barrera`)
+
+addTheme('Memes','#ff9d97',`Tung Tung Sahur|Son 😭|Tralalero Tralala|Bombardiro Crocodilo|Ballerina Cappuccina|Cappuccino Assassino|Lirili Larila|Brr Brr Patapim|Chimpanzini Bananini|Trippi Troppi|
+Six Seven|Skibidi Toilet|Chill Guy|Gigachad|Sigma|Mewing|Rizz|Aura|NPC|Ohio|
+Tilín|El Pepe|Ete Sech|Potaxie|Jiafei|La Grasa|Bebito Fiu Fiu|Chimuelo|Ayuwoki|Marcianito|
+Doge|Cheems|Floppa|Bingus|Pop Cat|Nyan Cat|Maxwell|Beluga|Gato llorando|Gato banana|
+Trollface|Forever Alone|Me Gusta|Wojak|Pepe the Frog|Stonks|Rickroll|Amogus|Dab|El Bicho|
+Baby Gronk|Smurf Cat|Quandale Dingle|John Pork|Big Chungus|Ugandan Knuckles|Harlem Shake|Coffin Dance|Pedro Mapache|Pikachu sorprendido`)
+
+addTheme('Internet','#a9baff',`TikTok|Instagram|Facebook|WhatsApp|YouTube|Twitch|Discord|Snapchat|Telegram|Pinterest|
+Twitter|Reddit|Google Maps|Gmail|Zoom|Spotify|ChatGPT|Wikipedia|Netflix|Duolingo|
+Uber|Rappi|Yape|Plin|Mercado Libre|Amazon|Temu|Shein|MrBeast|Ibai|
+El Rubius|AuronPlay|Luisito Comunica|Fernanfloo|Germán Garmendia|Dross|App|Streamer|Influencer|Selfie|
+Unboxing|Historia|Video|Like|Chat|Sticker|Audio|Videollamada|Pantalla|Captura|
+Filtro|Meme|Emoji|Hashtag|Podcast|Contraseña|Suscriptor|Notificación|Wi-Fi|QR`)
+
+// Mundo real
+addTheme('Ropa','#78e4c0',`Polo|Camisa|Blusa|Uniforme|Polera|Chompa|Casaca|Abrigo|Chaleco|Saco|
+Pantalón|Jeans|Short|Falda|Vestido|Terno|Pijama|Bata|Buzo|Mandil|
+Medias|Calzoncillos|Calzón|Sostén|Bikini|Trusa|Zapatillas|Zapatos|Botas|Sandalias|
+Pantuflas|Tacones|Chimpunes|Mocasines|Botines|Gorra|Gorro|Sombrero|Boina|Capucha|
+Bufanda|Guantes|Corbata|Corbatín|Correa|Tirantes|Pañuelo|Poncho|Disfraz|Impermeable|
+Collar|Pulsera|Anillo|Aretes|Vincha|Corona|Reloj|Lentes|Cartera|Mochila`)
+
+addTheme('Profesiones','#ffb575',`Médico|Enfermera|Dentista|Veterinario|Cirujano|Psicóloga|Farmacéutico|Nutricionista|Fisioterapeuta|Paramédico|
+Policía|Bombero|Salvavidas|Vigilante|Soldado|Detective|Abogada|Juez|Presidente|Alcalde|
+Profesor|Director|Bibliotecaria|Científico|Astronauta|Ingeniero|Arquitecta|Programador|Electricista|Mecánico|
+Carpintero|Gasfitero|Albañil|Pintor|Jardinero|Agricultor|Pescador|Minero|Panadero|Pastelera|
+Chef|Mesero|Barista|Cajero|Vendedor|Repartidor|Taxista|Piloto|Azafata|Capitán|
+Peluquero|Maquilladora|Sastre|Fotógrafo|Periodista|Actor|Cantante|Payaso|Mago|Árbitro`)
+
+addTheme('Objetos','#85d2ff',`Celular|Cargador|Radio|Televisor|Laptop|Teclado|Mouse|Impresora|Cámara|Reloj|
+Despertador|Calculadora|Linterna|Pilas|Ventilador|Secadora|Plancha|Licuadora|Tostadora|Microondas|
+Refrigeradora|Lavadora|Aspiradora|Escoba|Trapeador|Esponja|Balde|Jabón|Toalla|Cepillo|
+Peine|Espejo|Papel|Paraguas|Lentes|Mochila|Maleta|Billetera|Llaves|Candado|
+Tijeras|Lapicero|Borrador|Cuaderno|Regla|Engrapadora|Martillo|Destornillador|Taladro|Clavo|
+Almohada|Colchón|Silla|Mesa|Botella|Taza|Tenedor|Cuchara|Sartén|Sacacorchos`)
+
+addTheme('Países','#a9baff',`Perú|Argentina|Bolivia|Brasil|Chile|Colombia|Ecuador|Paraguay|Uruguay|Venezuela|
+México|Estados Unidos|Canadá|Cuba|Panamá|Costa Rica|Jamaica|República Dominicana|Guatemala|El Salvador|
+España|Portugal|Francia|Italia|Alemania|Reino Unido|Irlanda|Países Bajos|Bélgica|Suiza|
+Suecia|Noruega|Finlandia|Dinamarca|Islandia|Grecia|Rusia|Ucrania|Polonia|Croacia|
+Turquía|China|Japón|Corea del Sur|Corea del Norte|India|Tailandia|Indonesia|Filipinas|Vietnam|
+Arabia Saudita|Emiratos Árabes Unidos|Catar|Egipto|Marruecos|Sudáfrica|Nigeria|Kenia|Australia|Nueva Zelanda`)
+
+addTheme('Lugares','#ffdc6c',`Playa|Piscina|Parque|Zoológico|Acuario|Cine|Teatro|Circo|Museo|Biblioteca|
+Colegio|Universidad|Guardería|Hospital|Consultorio|Farmacia|Comisaría|Cuartel|Cárcel|Iglesia|
+Cementerio|Banco|Supermercado|Mercado|Bodega|Tienda|Zapatería|Panadería|Heladería|Restaurante|
+Cafetería|Chifa|Pollería|Peluquería|Gimnasio|Estadio|Discoteca|Karaoke|Hotel|Aeropuerto|
+Estación|Paradero|Puerto|Grifo|Estacionamiento|Taller|Oficina|Ascensor|Baño|Cocina|
+Dormitorio|Balcón|Azotea|Granja|Bosque|Desierto|Selva|Montaña|Cueva|Feria`)
+
+addTheme('Transporte','#ff9d97',`Auto|Taxi|Combi|Mototaxi|Bus|Metropolitano|Microbús|Camión|Cisterna|Ambulancia|
+Patrullero|Limusina|Camioneta|Convertible|Todoterreno|Furgoneta|Tractor|Excavadora|Grúa|Tanque|
+Remolque|Moto|Bicicleta|Triciclo|Monociclo|Patineta|Patines|Scooter|Carretilla|Carreta|
+Carruaje|Trineo|Tren|Locomotora|Metro|Tranvía|Teleférico|Carroza|Avión|Avioneta|
+Helicóptero|Globo|Cohete|Nave|Parapente|Paracaídas|Dirigible|Dron|Barco|Crucero|
+Velero|Lancha|Canoa|Kayak|Submarino|Yate|Balsa|Bote|Buque|Góndola`)
+
+addTheme('Emociones','#ffa4d4',`Alegría|Tristeza|Enojo|Miedo|Sorpresa|Asco|Vergüenza|Celos|Envidia|Orgullo|
+Nervios|Ansiedad|Aburrimiento|Calma|Confusión|Entusiasmo|Frustración|Alivio|Culpa|Nostalgia|
+Amor|Ternura|Admiración|Timidez|Pánico|Desesperación|Impaciencia|Gratitud|Esperanza|Decepción|
+Desconfianza|Curiosidad|Inseguridad|Satisfacción|Soledad|Arrepentimiento|Indiferencia|Rabia|Valentía|Euforia|
+Ilusión|Fastidio|Pereza|Dolor|Sueño|Hambre|Sed|Cansancio|Mareo|Frío|
+Calor|Picazón|Cosquillas|Susto|Llanto|Risa|Desamor|Vértigo|Terror|Enamoramiento`)
+
+addTheme('Marcas','#c5acff',`Coca-Cola|Pepsi|Inca Kola|Sprite|Fanta|Red Bull|Monster Energy|Starbucks|McDonald’s|Burger King|
+KFC|Pizza Hut|Domino’s Pizza|Dunkin’|Bembos|Popeyes|Oreo|Doritos|Pringles|Cheetos|
+Lay’s|Nestlé|Nutella|Gloria|D’Onofrio|Sublime|Ariel|Colgate|Nivea|Dove|
+Nike|Adidas|Puma|Reebok|Converse|Vans|Zara|Gucci|Louis Vuitton|Rolex|
+Apple|Samsung|Xiaomi|Huawei|Sony|Nintendo|Microsoft|Google|Amazon|Netflix|
+Disney+|Spotify|Toyota|BMW|Mercedes-Benz|Ferrari|Lamborghini|Tesla|Honda|Volkswagen`)
+
+// De todo reúne las tarjetas de todas las temáticas sin repetir respuestas.
 decks[0]=Array.from(new Set(decks.flat()))

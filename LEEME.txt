@@ -1,7 +1,7 @@
-﻿CHARADAS  |  Guía rápida
+﻿CHARADAS v1.1  |  Guía rápida
 
-1. Extrae todo el ZIP.
-2. Abre index.html en un navegador. Este archivo incluye el juego completo
+1. Si descargaste un ZIP, extrae los archivos.
+2. Abre Charadas-offline.html en un navegador. Incluye el juego completo
    y puede abrirse sin conexión. En el celular, usa «Abrir con» y elige
    un navegador que ejecute JavaScript.
 3. Elige la temática y la duración. Pulsa Jugar, coloca el celular en
@@ -16,11 +16,11 @@ En PC usa las flechas arriba y abajo o pulsa Acierto y Pasar. Pulsa P para
 pausar o continuar. El botón de pausa también permite terminar la ronda.
 
 Al abrir un archivo local, algunos navegadores restringen el sensor. En ese
-caso puedes jugar con los botones o usar la versión web con tu cuenta.
-https://charadas-al-vuelo-f29.vivacioussequoia32.chatgpt.site
+caso puedes jugar con los botones o usar la versión web.
+https://blacknoir01.github.io/charadas/
 
 CÓDIGO Y RECURSOS
-La carpeta docs contiene los archivos editables de la versión 1.0.
+La carpeta docs contiene los archivos editables de la versión 1.1.
 Abre docs/index.html para ver tus cambios después de editar y recargar.
 Charadas-offline.html es una copia independiente y no se actualiza
 automáticamente cuando editas la carpeta docs.
@@ -36,4 +36,6 @@ automáticamente cuando editas la carpeta docs.
 
 Para agregar palabras a una temática, abre docs/words.js en un editor
 de texto, separa las entradas con | y guarda en UTF-8. La opción De todo
-se forma automáticamente con las entradas de todas las temáticas.
+se forma automáticamente con las entradas de todas las temáticas,
+incluidos los memes. Usa sustantivos de una palabra para las cosas
+cotidianas. Conserva los nombres propios, títulos y memes breves.

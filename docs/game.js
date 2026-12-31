@@ -60,7 +60,7 @@ function choosePage(page){
 }
 function home(){
  clearInterval(tickID);release();stopSensor()
- render('home-screen',`<header><div class="brand">${logo}<span>Charadas</span><small class="version">v1.0</small></div>${soundBtn()}${round('help','help','Cómo jugar')}</header>
+ render('home-screen',`<header><div class="brand">${logo}<span>Charadas</span><small class="version">v1.1</small></div>${soundBtn()}${round('help','help','Cómo jugar')}</header>
  <section class="home"><h1 class="heading">${strokes}Elige una temática${strokes}</h1>
  <div class="pages" role="group" aria-label="Grupos de temáticas">${groups.map((g,i)=>`<button data-page="${i}" aria-pressed="${pageOf()===i}">${g}</button>`).join('')}</div>
  <div class="grid" role="group" aria-label="Temáticas">${categoryCards()}</div>
@@ -69,7 +69,7 @@ function home(){
 }
 function instructions(){
  help.innerHTML=`<div class="row"><h2 id="helpTitle">Cómo jugar</h2>${round('dismiss','close','Cerrar')}</div>
- <ol><li>Elige una temática en Clásicas, Cultura pop o Mundo real y ajusta el tiempo. «De todo» mezcla los tres grupos. Toca <b>Jugar</b> y permite el acceso al movimiento si te lo pide.</li><li>Pon el celular en horizontal sobre tu frente, con la pantalla hacia tus amigos. Ellos te darán pistas o harán mímica.</li><li>Si adivinas, inclina la pantalla hacia el techo para sumar un punto. Para pasar, inclínala hacia el suelo. Vuelve al centro después de cada gesto.</li><li>También puedes tocar <b>Acierto</b> o <b>Pasar</b>, o usar las flechas arriba y abajo del teclado.</li><li>Al terminar, verás tus puntos y las palabras jugadas. Pasar no resta puntos.</li></ol>`
+ <ol><li>Elige una temática y ajusta el tiempo. «De todo» mezcla todas las temáticas, incluidos los memes de Cultura pop. Toca <b>Jugar</b> y permite el acceso al movimiento si te lo pide.</li><li>Pon el celular en horizontal sobre tu frente, con la pantalla hacia tus amigos. Ellos te darán pistas o harán mímica.</li><li>Si adivinas, inclina la pantalla hacia el techo para sumar un punto. Para pasar, inclínala hacia el suelo. Vuelve al centro después de cada gesto.</li><li>También puedes tocar <b>Acierto</b> o <b>Pasar</b>, o usar las flechas arriba y abajo del teclado.</li><li>Al terminar, verás tus puntos y las palabras jugadas. Pasar no resta puntos.</li></ol>`
  help.showModal()
 }
 function shuffle(list){

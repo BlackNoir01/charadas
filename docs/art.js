@@ -125,9 +125,15 @@ artList.push(
  <rect x="44" y="13" width="72" height="11" rx="5" fill="#ffe46a"/><path d="M59 33q2 21 9 25" stroke="#fff2aa" stroke-width="6"/>
  <rect x="52" y="90" width="56" height="16" rx="5" fill="#8264d0"/>
  <path d="m83 31 6 10 11 2-8 8 1 11-10-5-11 5 2-11-8-8 11-2Z" fill="#fff" stroke-width="3"/>`,9),
- sticker(`<path d="M44 33h72l11 68H33Z" fill="#8e72f6"/><path d="M44 33h72l-7 68H33Z" fill="#ffdb65"/>
- <path d="M59 44V30q0-18 17-18t17 18v14" stroke-width="6"/><path d="M43 93l5-39" stroke="#fff3cd" stroke-width="5"/>
- <path d="M76 86 58 68q-6-20 18-11 24-9 18 11Z" fill="#ff5e84" stroke-width="3"/>`),
+ sticker(`<circle cx="80" cy="60" r="49" fill="#ffcf38"/>
+ <path d="M37 59a43 43 0 0 1 86 0q-4 35-43 35T37 59" fill="#ffe359" stroke="none"/>
+ <path d="M49 37q6-10 18-13" stroke="#fff7b5" stroke-width="6"/>
+ <path d="m50 44 16 8-16 4m60-12-16 8 16 4" stroke-width="6"/>
+ <path d="M49 66q31 5 62 0-4 31-31 31T49 66Z" fill="#492644"/>
+ <path d="M52 67q28 5 56 0l-5 10q-23 4-46 0Z" fill="white" stroke-width="3"/>
+ <path d="M61 90q18-16 38 0-19 14-38 0Z" fill="#ff728b" stroke-width="3"/>
+ <path d="M44 56Q15 58 24 74t20-18Zm72 0q29 2 20 18t-20-18Z" fill="#68d7ff"/>
+ <path d="m30 68 4-3m96 3-4-3" stroke="white" stroke-width="3"/>`,-12),
  sticker(`<rect x="46" y="9" width="62" height="101" rx="12" fill="#8664fa"/><rect x="52" y="17" width="50" height="78" rx="7" fill="#c3ecff" stroke-width="3"/>
  <path d="M73 102h8"/><path d="M53 31H32q-9 0-9 9v18q0 8 9 8h3l10 10V66h19q9 0 9-9V40q0-9-9-9Z" fill="#fff"/>
  <path d="M35 49h1m11 0h1m11 0h1" stroke-width="6"/>
@@ -162,9 +168,7 @@ artList.push(
  <path d="M60 61 47 49q-5-17 13-9 18-8 13 9Zm40 0L87 49q-5-17 13-9 18-8 13 9Z" fill="#ff597b" stroke-width="3"/>
  <path d="M55 71h50q-2 22-25 22T55 71Z" fill="#4b2f53"/>
  <path d="M65 87q15-13 30 0-15 10-30 0" fill="#ff7994" stroke="none"/>`),
- sticker(`<path d="M26 63 36 29l43 4 11 43-39 19Z" fill="#ffdc58"/>
- <path d="M32 45q-8 39 29 47l-27 12 40 2q26-6 26-29L87 34Z" fill="#ffdc58"/>
- <path d="M41 58q6-9 12-2m13-2q6-9 12-2M51 68q18 17 26-4Z" fill="white"/>
- <path d="m72 17 55 10-2 38q-2 23-33 32-31-18-27-43Z" fill="#9984fc"/>
- <path d="M78 42q5 10 12 4m12 3q5 8 13 0M80 72q17-12 28 4" stroke-width="5"/>`,4)
+ sticker(`<path d="M44 33h72l11 68H33Z" fill="#8e72f6"/><path d="M44 33h72l-7 68H33Z" fill="#ffdb65"/>
+ <path d="M59 44V30q0-18 17-18t17 18v14" stroke-width="6"/><path d="M43 93l5-39" stroke="#fff3cd" stroke-width="5"/>
+ <path d="M76 86 58 68q-6-20 18-11 24-9 18 11Z" fill="#ff5e84" stroke-width="3"/>`)
 )
